@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935529544355",
+    "project_id": "autoalert-ce43d",
+    "storage_bucket": "autoalert-ce43d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935529544355:android:e060386437d2c3a0af1d16",
+        "android_client_info": {
+          "package_name": "com.example.AutoAlertPaid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKc5Z8shu-jE4bKQ4xsHEQM9lgv5IaJEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
