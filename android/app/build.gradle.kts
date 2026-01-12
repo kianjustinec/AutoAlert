@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.AutoAlertPaid"
+    namespace = "auto.alert.capstone"
     // Use API 36 to match the installed Android SDK and avoid missing platform errors
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
@@ -24,7 +24,7 @@ android {
 
     defaultConfig {
     // Unique Application ID registered in Firebase.
-    applicationId = "com.example.AutoAlertPaid"
+    applicationId = "auto.alert.capstone"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
     minSdk = maxOf(21, flutter.minSdkVersion)
@@ -58,7 +58,7 @@ flutter {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.3")
-    implementation(platform("com.google.firebase:firebase-bom:34.3.0"))
+    implementation(platform("com.google.firebase:firebase-bom:34.7.0"))
     implementation("com.google.firebase:firebase-analytics")
     implementation("com.google.firebase:firebase-appcheck-playintegrity")
     implementation("com.google.android.gms:play-services-mlkit-face-detection:17.1.0")

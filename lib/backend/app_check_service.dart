@@ -120,7 +120,7 @@ class AppCheckService {
   // a MethodChannel (see android/app/src/.../MainActivity.kt) to help
   // diagnose setup.
   static const MethodChannel _channel = MethodChannel(
-    'com.example.AutoAlertPaid/app_check',
+    'auto.alert.capstone/app_check',
   );
 
   Future<String?> readAndroidDebugTokenProp() async {
